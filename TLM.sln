@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TLM.Functions", "TLM.Functions\TLM.Functions.csproj", "{1A3813EB-21C9-4F24-A681-CE46FFEBB927}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TLM.Core", "TLM.Core\TLM.Core.csproj", "{FD7D476F-BDDB-411B-AE6C-DBE4C72C7EBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TLM.Tests", "TLM.Tests\TLM.Tests.csproj", "{4F35077A-A704-48DA-B47F-7EB2ADF00F18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A3813EB-21C9-4F24-A681-CE46FFEBB927}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A3813EB-21C9-4F24-A681-CE46FFEBB927}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A3813EB-21C9-4F24-A681-CE46FFEBB927}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A3813EB-21C9-4F24-A681-CE46FFEBB927}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD7D476F-BDDB-411B-AE6C-DBE4C72C7EBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD7D476F-BDDB-411B-AE6C-DBE4C72C7EBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD7D476F-BDDB-411B-AE6C-DBE4C72C7EBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD7D476F-BDDB-411B-AE6C-DBE4C72C7EBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F35077A-A704-48DA-B47F-7EB2ADF00F18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F35077A-A704-48DA-B47F-7EB2ADF00F18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F35077A-A704-48DA-B47F-7EB2ADF00F18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F35077A-A704-48DA-B47F-7EB2ADF00F18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
